@@ -19,7 +19,7 @@ on:
 jobs:
   kustomize:
     name: 🧪 kustomize
-    uses: ohanalabs-ai/github-platform/.github/workflows/kubernetes-kustomize-devsecops.yaml@main
+    uses: ohanalabs-ai/github-platform/.github/workflows/kubernetes-kustomize-devsecops.yaml@fda4c411829a10e7a36b87cbe4452ea61f3293a7 # main
     permissions:
       contents: read
       packages: read         # this repo's private ghcr.io images
