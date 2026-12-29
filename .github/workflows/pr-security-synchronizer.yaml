@@ -11,7 +11,7 @@ on:
 jobs:
   sync:
     name: 🛡️ synchronizer
-    uses: ohanalabs-ai/github-platform/.github/workflows/pr-security-synchronizer.yaml@main
+    uses: ohanalabs-ai/github-platform/.github/workflows/pr-security-synchronizer.yaml@fda4c411829a10e7a36b87cbe4452ea61f3293a7 # main
     permissions:
       contents: write        # the one fix commit on this PR
       pull-requests: write   # sticky consolidated comment
